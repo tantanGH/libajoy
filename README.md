@@ -42,7 +42,7 @@ my_app/
 
 ヘッダー検索パスとライブラリ検索パスをMakefile内で
 ```
--I../libs/libhimem/include
--L../libs/libhimem/lib
+-I../libs/libajoy/include
+-L../libs/libajoy/lib
 ```
 のように指定し、`-lajoy` でリンクできます。
